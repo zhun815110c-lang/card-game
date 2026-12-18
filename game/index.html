@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Duel — an elemental card game</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand"><span class="brand-mark">✦</span> LANTERN DUEL</div>
+    <div id="turn-banner">Your turn</div>
+    <div class="top-actions">
+      <button id="sound-btn" class="ghost-btn" title="Toggle sound (M)">♪ Sound</button>
+      <button id="help-btn" class="ghost-btn" title="How to play (H)">? Rules</button>
+      <button id="restart-btn" class="ghost-btn" title="New duel (R)">↻ New duel</button>
+    </div>
+  </header>
+
+  <section id="enemy-zone" class="zone">
+    <div class="hero-row">
+      <div id="enemy-hero" class="hero enemy" data-target="enemy-hero"></div>
+      <div id="enemy-hand" class="hand enemy-hand"></div>
+      <div class="pile-box">
+        <div class="pile" id="enemy-deck"></div>
+        <div class="pile-label">Keeper's deck</div>
+      </div>
+    </div>
+    <div id="enemy-board" class="board"></div>
+  </section>
+
+  <section id="midline">
+    <div id="intent" title="What the Keeper plans to do next"></div>
+    <div id="log" aria-live="polite"></div>
+    <button id="end-turn">End turn ⏎</button>
+  </section>
+
+  <section id="player-zone" class="zone">
+    <div id="player-board" class="board"></div>
+    <div class="hero-row">
+      <div id="player-hero" class="hero player" data-target="player-hero"></div>
+      <div id="player-hand" class="hand player-hand"></div>
+      <div class="pile-box">
+        <div class="pile" id="player-deck"></div>
+        <div class="pile-label">Your deck</div>
+      </div>
+    </div>
+  </section>
+
+  <div id="floaters"></div>
+  <div id="overlay"></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
